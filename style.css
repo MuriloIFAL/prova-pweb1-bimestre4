@@ -1,1 +1,51 @@
+:root{
+    --cor: #5F9EA0;
+    --cor2: #20B2AA;
+    --outracor: #FFFACD;
+}
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(90deg, var(--cor), var(--cor2));
+    margin: 0 auto;
+      height: 100vh; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+
+.cartao {
+    background-color: var(--outracor);
+    border: 8px dashed #D2691E;
+    border-radius: 12px;
+    margin: 0 auto;
+    padding: 42px;
+    flex-wrap: wrap;
+    width: 60%;
+    box-sizing: border-box;
+    font-size: 1.2rem;
+    gap: 24px
+    position: absolute;
+    text-align: center;
+    box-shadow: 1rem 1rem 0.2rem rgba(00, 00, 62, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.rodape {
+    text-align: center;
+    color: #324D3D;
+    padding: 8px;
+    width: fit-content;
+    margin: 0 auto; 
+    font-size: 0.9rem;
+    border: 3px solid black;
+    position: absolute;
+    bottom: 16px;
+}
