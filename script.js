@@ -38,7 +38,7 @@ form.addEventListener("submit", (evento) => {
   }
 
   // Se vc passou por tudo
-  aviso.textContent = `Cadastro de ${nome.value} enviado! ✅`;
+  aviso.textContent = `Cadastro de ${nome.value} enviado parabens!`;
   aviso.classList.add("ok");
 });
 
