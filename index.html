@@ -1,1 +1,40 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link ref="stylesheet" href="style.css">
+ </head>
+<body>
+    <div class="cartao">
+  <form id="cadastro" novalidate>
+    <label>Nome: <input id="nome" type="text" placeholder="Digita aí mano"></label><br>
+    <label>E-mail: <input id="email" type="email" placeholder="Digita aí eu tenho ansiedade"></label><br>
+    <label>CPF: <input id="CPF" type="number" placeholder="Digita aí por favorzinho"></label><br>
+    <label>Data de Nascimento:<input id="data" type="date"></label><br>
+    <label> Curso:
+      <select id="curso">
+      <option value="BSI">Sistemas de Informação</option>
+      <option value="ADS">Análise e Desenvolvimento</option>
+      </select>
+    </label>
+    <br>
+    <label> Turno:
+      <fieldset>
+          <label><input type="radio" name="turno" value="manhã" checked> Manhã</label>
+          <label><input type="radio" name="turno" value="noite"> Noite</label>
+     </fieldset>
+     <br>
+     <label><input id="aceita" type="checkbox">Aceito os termos</label>
+      
+    </label>
+    <br>
+    <button type="submit">Cadastrar</button>
+    <p id="aviso"></p>
+  </form>
+    </div>
+  
+  <footer><div class="rodape">feito por Murilo e Joaquim</div></footer>
+</body>
+</html>
