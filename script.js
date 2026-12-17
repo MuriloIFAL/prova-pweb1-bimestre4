@@ -19,6 +19,7 @@ form.addEventListener("submit", (evento) => {
     return falhar(nome, "Informe o seu nome.");
   }
 
+  //esse e pro cara ver se o email não tem @ e .
   if (!email.value.includes("@") || !email.value.includes(".")) {
     return falhar(email, "E-mail inválido.");
   }
@@ -29,10 +30,16 @@ form.addEventListener("submit", (evento) => {
     return falhar(cpf, "CPF inválido (deve conter 11 números).");
   }
 
+   //esse ai e pra se a data de nascimento for bosta nenhuma
   if (dataNascimento.value === "") {
     return falhar(dataNascimento, "Informe a sua data de nascimento.");
   }
 
+  if (dataNascimento.value > 2026) {
+    return falhar(dataNascimento, "Coloque uma data de nascimento válida.")
+  }
+  
+  //esse ai é pra ver se o usuario nao aceitou
   if (!aceitou.checked) {
     return falhar(aceitou, "Você precisa aceitar os termos.");
   }
@@ -42,6 +49,8 @@ form.addEventListener("submit", (evento) => {
   aviso.classList.add("ok");
 });
 
+
+  //isso aí é pra quando der ruim
 function falhar(campo, mensagem) {
   campo.classList.add("erro");
   campo.focus();
